@@ -4,9 +4,9 @@ Category: General
 Difficulty: Easy
 Level: Level 1
 Platform: SEED-IT Platform (https://seedit.site)
-Date Solved: 2026-12-16
+Date Solved: 2026-12-17
 Language: python
 """
 
-num = int(input())
-print(chr(num))
+ascii_code = int(input().strip())
+print(chr(ascii_code))
