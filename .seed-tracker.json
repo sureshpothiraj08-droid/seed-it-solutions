@@ -174,14 +174,14 @@
       "questionId": "Q0.15",
       "title": "Float to Integer Truncation",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
-      "lastSolvedAt": "2026-12-17T11:46:11.848Z"
+      "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-17T16:27:59.911Z"
     },
     "Q0.8": {
       "questionId": "Q0.8",
@@ -198,5 +198,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:27:56.692Z"
+  "lastSynced": "2026-12-17T16:27:59.911Z"
 }
