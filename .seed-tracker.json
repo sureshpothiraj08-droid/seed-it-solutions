@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-17T11:46:11.848Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-17T12:36:56.445Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T11:46:11.849Z"
+  "lastSynced": "2026-12-17T12:36:56.445Z"
 }
