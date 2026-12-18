@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:40:50.061Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -286,8 +287,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-18T02:54:02.953Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "slug": "basic-level-0-datatypes-18-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:40:50.061Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T02:54:02.953Z"
+  "projects": []
 }
