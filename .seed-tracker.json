@@ -300,8 +300,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
       "lastSolvedAt": "2026-12-18T08:44:10.224Z"
+    },
+    "Q0.44": {
+      "questionId": "Q0.44",
+      "title": "Valid Triangle by Three Sides",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
+      "lastSolvedAt": "2026-12-18T13:08:00.015Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T08:44:10.224Z"
+  "lastSynced": "2026-12-18T13:08:00.015Z"
 }
