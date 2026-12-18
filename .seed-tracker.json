@@ -181,7 +181,7 @@
         "python"
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
-      "lastSolvedAt": "2026-12-17T16:27:59.911Z"
+      "lastSolvedAt": "2026-12-18T02:53:25.016Z"
     },
     "Q0.8": {
       "questionId": "Q0.8",
@@ -224,5 +224,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T02:53:17.850Z"
+  "lastSynced": "2026-12-18T02:53:25.016Z"
 }
