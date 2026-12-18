@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T08:41:26.453Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -291,22 +290,18 @@
     "Q0.19": {
       "questionId": "Q0.19",
       "title": "Print Single Percent Sign",
-      "slug": "basic-level-0-datatypes-18-1",
+      "level": 1,
       "category": "Math",
       "difficulty": "Beginner",
-      "level": 1,
-      "qbCategory": "CCD",
-      "tags": [
-        ".c",
-        "programming"
-      ],
-      "isCourseProblem": false,
-      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "language": "python",
       "languages": [
-        "python3"
+        "python3",
+        "python"
       ],
-      "lastSolvedAt": "2026-12-18T08:41:26.453Z"
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-18T08:43:56.510Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-18T08:43:56.510Z"
 }
