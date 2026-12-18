@@ -313,8 +313,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T13:08:01.487Z"
+    },
+    "Q0.29": {
+      "questionId": "Q0.29",
+      "title": "Sort Three Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T13:21:17.094Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T13:08:01.487Z"
+  "lastSynced": "2026-12-18T13:21:17.094Z"
 }
