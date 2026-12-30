@@ -547,8 +547,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
       "lastSolvedAt": "2026-12-29T15:14:53.408Z"
+    },
+    "Q0.323": {
+      "questionId": "Q0.323",
+      "title": "Top K Frequent Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.323-top-k-frequent-elements",
+      "lastSolvedAt": "2026-12-30T13:08:10.257Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T15:14:53.408Z"
+  "lastSynced": "2026-12-30T13:08:10.257Z"
 }
